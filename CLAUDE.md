@@ -78,9 +78,8 @@ Font classes: `font-poppins`, `font-shadows`
 - Round 1 (pump-priming, £3,000 each): Living in Clover, ThermoAge, Human-Centred Housing Design, Indoor/Outdoor Air
 - Round 2 (ECR-led, £1,500 each): Child-Friendly Futures, Home Microbiomes, Sonic Belonging, Infection Transmission
 
-**Current upcoming events (as of September 2026):**
-- Design for Safety: is everyone safe? (Jenny McLaughlin, Heathrow) — 17 September 2026, 12–1pm, online (`events/seminars/jenny/`)
-- Burning for Warmth (Dr Kathy Davies & Dr Rebecca Wright, Northumbria) — 19 November 2026, 12–1pm, hybrid; room and registration link TBC (`events/seminars/kathy/`)
+**Current upcoming events (as of November 2026):**
+- Schools as Living Labs (Dr Gabriela Zapata-Lancaster & Dr Shuangyu Wei, Cardiff University) — 25 February 2027, 12–1pm, online; registration link TBC (`events/seminars/schools-as-living-labs/`)
 
 ---
 
