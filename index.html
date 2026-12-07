@@ -237,7 +237,7 @@
       </div>
 
       <!-- Mobile Menu Button -->
-      <button class="md:hidden text-gray-600 hover:text-hbnGreen p-2 rounded-lg
+      <button class="lg:hidden text-gray-600 hover:text-hbnGreen p-2.5 -mr-2.5 rounded-lg
                      focus:outline-none focus:ring-2 focus:ring-hbnGreen focus:ring-offset-2" 
               id="mobile-menu-button" 
               aria-label="Open navigation menu"
@@ -249,7 +249,7 @@
       </button>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden md:flex space-x-6 lg:space-x-8" id="main-nav" role="navigation" aria-label="Main navigation">
+      <nav class="hidden lg:flex space-x-5 xl:space-x-8 whitespace-nowrap" id="main-nav" role="navigation" aria-label="Main navigation">
         <a href="index.html" 
            class="text-hbnGreen font-medium transition-colors border-b-2 border-hbnGreen pb-1"
            aria-current="page">Home</a>
@@ -269,7 +269,7 @@
     </div>
     
     <!-- Mobile Navigation (Hidden by default) -->
-    <div class="md:hidden hidden bg-white w-full border-t border-gray-100" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <div class="lg:hidden hidden bg-white w-full border-t border-gray-100" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
       <div class="px-6 py-4 space-y-1">
         <a href="index.html" class="block py-3 px-4 text-hbnGreen font-medium bg-green-50 rounded-lg" aria-current="page">Home</a>
         <a href="about.html" class="block py-3 px-4 text-gray-600 hover:text-hbnGreen hover:bg-gray-50 font-medium rounded-lg transition-colors">About Us</a>
@@ -300,12 +300,14 @@
     <section class="relative min-h-[70vh] md:min-h-[80vh] flex items-center pt-20">
       <!-- Background Image -->
       <div class="absolute inset-0 z-0">
-        <img src="assets/images/building_roger.jpg" 
-             alt="" 
+        <img src="assets/images/home/hero-health-sciences-garden.jpg"
+             alt=""
              role="presentation"
+             width="1600" height="1066"
+             fetchpriority="high"
              class="w-full h-full object-cover">
-        <!-- Overlay for better text readability -->
-        <div class="absolute inset-0 bg-white/80"></div>
+        <!-- Overlay for text readability: solid behind the text, letting the photo show at the edges -->
+        <div class="absolute inset-0" style="background:radial-gradient(ellipse 70% 65% at 50% 50%,rgba(255,255,255,0.9) 0%,rgba(255,255,255,0.78) 55%,rgba(255,255,255,0.35) 100%)"></div>
       </div>
 
       <!-- Wispy floating blobs — decorative background accents -->
@@ -315,34 +317,32 @@
         <div style="position:absolute;top:30%;left:20%;width:35%;height:50%;background:radial-gradient(ellipse at 50% 50%,rgba(131,96,169,0.09) 0%,transparent 65%);border-radius:50% 50% 40% 60%/40% 55% 45% 60%;animation:blobFloat 8s ease-in-out infinite alternate;"></div>
       </div>
 
-      <div class="container mx-auto px-6 py-20 md:py-32 relative z-10">
+      <div class="container mx-auto px-6 pt-14 pb-10 md:py-32 relative z-10">
         <!-- Main Content -->
-        <div class="max-w-4xl mx-auto space-y-8 text-center animate-fade-in-up">
+        <div class="max-w-4xl mx-auto space-y-5 md:space-y-8 text-center animate-fade-in-up">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-hbnGreenDark">
+            <span class="hidden sm:inline">University of Leeds &middot; </span>8 funded projects &middot; 500+ members
+          </p>
+
           <h1 id="hero-heading" class="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 leading-tight">
             Healthy Buildings Network Leeds
           </h1>
-          
-          <p class="text-2xl md:text-3xl text-hbnGreen font-shadows">
+
+          <p class="text-2xl md:text-3xl text-hbnGreenDark font-shadows">
             Hyper-local to global
           </p>
-          
-          <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
-            Welcome to the Healthy Buildings Network Leeds, where we collaborate on 
-            research, innovation, and education for healthier, more sustainable 
-            buildings and their environments.
-          </p>
-          
-          <p class="text-lg md:text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto">
-            Born out of a Horizons Challenge Network at the University of Leeds, 
-            we empower collaborations across disciplines and between academia, industry, and the public.
+
+          <p class="text-lg md:text-xl text-gray-800 leading-relaxed max-w-3xl mx-auto">
+            We bring academia, industry and the public together on research, innovation
+            and education for healthier, more sustainable buildings.
           </p>
 
-          <div class="flex flex-wrap justify-center gap-4 pt-4">
+          <div class="flex flex-wrap justify-center gap-4 pt-2 md:pt-4">
             <a href="membership.html" 
                class="px-8 py-4 text-lg font-semibold text-white 
                       bg-hbnGreenDark rounded-full hover:bg-green-800 
                       transition-all duration-300 transform hover:scale-105 active:scale-95
-                      focus:outline-none focus:ring-4 focus:ring-hbnGreen/50
+                      focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2
                       shadow-lg hover:shadow-xl">
               Join Us
             </a>
@@ -350,7 +350,7 @@
                class="px-8 py-4 text-lg font-semibold text-hbnGreen 
                       border-2 border-hbnGreen bg-white rounded-full hover:bg-gray-50 
                       transition-all duration-300 transform hover:scale-105 active:scale-95
-                      focus:outline-none focus:ring-4 focus:ring-hbnGreen/50
+                      focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2
                       shadow-lg hover:shadow-xl">
               Latest Events
             </a>
@@ -415,14 +415,15 @@
       <div class="container mx-auto max-w-4xl px-6 text-center">
         <h2 id="what-we-do-heading" class="section-title mb-8">What We Do</h2>
         <p class="text-lg text-gray-600 leading-relaxed mb-8 mt-12">
-          We connect experts, practitioners, and community members to explore 
-          how buildings impact health and well-being. Our activities include 
+          Born out of a Horizons Challenge Network at the University of Leeds, we connect
+          experts, practitioners, and community members to explore how buildings impact
+          health and well-being. Our activities include 
           seminars, funded research projects, and collaborative initiatives 
           to make indoor environments better for everyone.
         </p>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
           <!-- Research Card -->
-          <a href="projects.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnPurple/50 rounded-xl">
+          <a href="projects.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
             <article class="bg-gray-50 p-6 rounded-xl shadow group-hover:shadow-lg transition-shadow duration-300 h-full">
               <div class="text-hbnPurple mb-4">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto group-hover:scale-110 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -435,7 +436,7 @@
           </a>
 
           <!-- Events Card -->
-          <a href="events.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnBlue/50 rounded-xl">
+          <a href="events.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
             <article class="bg-gray-50 p-6 rounded-xl shadow group-hover:shadow-lg transition-shadow duration-300 h-full">
               <div class="text-hbnBlue mb-4">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto group-hover:scale-110 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -448,7 +449,7 @@
           </a>
 
           <!-- Collaboration Card -->
-          <a href="membership.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
+          <a href="membership.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
             <article class="bg-gray-50 p-6 rounded-xl shadow group-hover:shadow-lg transition-shadow duration-300 h-full">
               <div class="text-hbnGreen mb-4">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto group-hover:scale-110 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -467,83 +468,95 @@
     <section class="py-20 bg-gray-50" aria-labelledby="healthy-buildings-heading">
       <div class="container mx-auto max-w-6xl px-6">
         <h2 id="healthy-buildings-heading" class="section-title text-center mb-16">What Are Healthy Buildings?</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8 mt-8 md:mt-12">
           
-          <a href="blog/healthy-buildings-definition.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
-            <article class="bg-white p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
-              <img src="assets/images/card_health.jpg"
-                   alt="Person experiencing wellbeing in a healthy indoor environment"
-                   class="w-full h-48 object-cover rounded-lg mb-6"
+          <a href="blog/healthy-buildings-definition.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
+            <article class="bg-white p-5 md:p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-0.5 flex gap-4 items-start md:block">
+              <img src="assets/images/home/card-health-sonic-belonging.jpg"
+                   alt="People dancing together in a community hall during the Sonic Belonging project"
+                   class="w-24 h-24 sm:w-28 sm:h-28 md:w-full md:h-48 shrink-0 object-cover rounded-lg md:mb-6 group-hover:scale-[1.02] transition-transform duration-300"
                    loading="lazy"
-                   width="400"
-                   height="192">
-              <h3 class="text-xl font-semibold mb-4 group-hover:text-hbnGreen transition-colors">Mental & Physical Health</h3>
-              <p class="text-gray-600">Healthy buildings enhance physical and mental well-being by fostering supportive social, economic, emotional, and environmental indoor climates.</p>
+                   width="800"
+                   height="600">
+              <div>
+                <h3 class="text-lg md:text-xl font-semibold mb-1 md:mb-4 group-hover:text-hbnGreen transition-colors">Mental & Physical Health</h3>
+                <p class="text-gray-700 text-sm md:text-base">Healthy buildings enhance physical and mental well-being by fostering supportive social, economic, emotional, and environmental indoor climates.</p>
+              </div>
             </article>
           </a>
 
-          <a href="projects.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
-            <article class="bg-white p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
-              <img src="assets/images/card_sustainability.jpg"
-                   alt="Sustainable building with green features and energy efficiency"
-                   class="w-full h-48 object-cover rounded-lg mb-6"
+          <a href="projects.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
+            <article class="bg-white p-5 md:p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-0.5 flex gap-4 items-start md:block">
+              <img src="assets/images/home/card-sustainability-child-friendly.jpg"
+                   alt="A timber frame with plants from the Child-Friendly Futures project"
+                   class="w-24 h-24 sm:w-28 sm:h-28 md:w-full md:h-48 shrink-0 object-cover rounded-lg md:mb-6 group-hover:scale-[1.02] transition-transform duration-300"
                    loading="lazy"
-                   width="400"
-                   height="192">
-              <h3 class="text-xl font-semibold mb-4 group-hover:text-hbnGreen transition-colors">Sustainability</h3>
-              <p class="text-gray-600">Buildings that minimise environmental impact while maximising occupant comfort through efficient resource use and smart design.</p>
+                   width="800"
+                   height="600">
+              <div>
+                <h3 class="text-lg md:text-xl font-semibold mb-1 md:mb-4 group-hover:text-hbnGreen transition-colors">Sustainability</h3>
+                <p class="text-gray-700 text-sm md:text-base">Buildings that minimise environmental impact while maximising occupant comfort through efficient resource use and smart design.</p>
+              </div>
             </article>
           </a>
 
-          <a href="projects.html#ecr-projects" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
-            <article class="bg-white p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
-              <img src="assets/images/card_innovation.jpg"
-                   alt="Innovative building technology and smart building systems"
-                   class="w-full h-48 object-cover rounded-lg mb-6"
+          <a href="projects.html#ecr-projects" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
+            <article class="bg-white p-5 md:p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-0.5 flex gap-4 items-start md:block">
+              <img src="assets/images/home/card-innovation-energy-workshop.jpg"
+                   alt="A researcher presenting air-flow simulation results at an HBN energy workshop"
+                   class="w-24 h-24 sm:w-28 sm:h-28 md:w-full md:h-48 shrink-0 object-cover rounded-lg md:mb-6 group-hover:scale-[1.02] transition-transform duration-300"
                    loading="lazy"
-                   width="400"
-                   height="192">
-              <h3 class="text-xl font-semibold mb-4 group-hover:text-hbnGreen transition-colors">Innovation</h3>
-              <p class="text-gray-600">Embracing new technologies and approaches to create spaces that actively contribute to occupant health and environmental stewardship.</p>
+                   width="800"
+                   height="600">
+              <div>
+                <h3 class="text-lg md:text-xl font-semibold mb-1 md:mb-4 group-hover:text-hbnGreen transition-colors">Innovation</h3>
+                <p class="text-gray-700 text-sm md:text-base">Embracing new technologies and approaches to create spaces that actively contribute to occupant health and environmental stewardship.</p>
+              </div>
             </article>
           </a>
 
-          <a href="projects/human-centered-housing.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
-            <article class="bg-white p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
-              <img src="assets/images/card_building_bw.jpg"
-                   alt="Inclusive and accessible building design process"
-                   class="w-full h-48 object-cover rounded-lg mb-6"
+          <a href="projects/human-centered-housing.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
+            <article class="bg-white p-5 md:p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-0.5 flex gap-4 items-start md:block">
+              <img src="assets/images/home/card-design-housing-talk.jpg"
+                   alt="A researcher presenting housing design work at the HBN 2026 Showcase"
+                   class="w-24 h-24 sm:w-28 sm:h-28 md:w-full md:h-48 shrink-0 object-cover rounded-lg md:mb-6 group-hover:scale-[1.02] transition-transform duration-300"
                    loading="lazy"
-                   width="400"
-                   height="192">
-              <h3 class="text-xl font-semibold mb-4 group-hover:text-hbnGreen transition-colors">Design</h3>
-              <p class="text-gray-600">Design through careful understanding of the end-user with inclusive, safe and collaborative approaches to suit.</p>
+                   width="800"
+                   height="533">
+              <div>
+                <h3 class="text-lg md:text-xl font-semibold mb-1 md:mb-4 group-hover:text-hbnGreen transition-colors">Design</h3>
+                <p class="text-gray-700 text-sm md:text-base">Design through careful understanding of the end-user with inclusive, safe and collaborative approaches to suit.</p>
+              </div>
             </article>
           </a>
 
-          <a href="membership.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
-            <article class="bg-white p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
-              <img src="assets/images/card_people.jpg"
-                   alt="Community members engaged in healthy building education"
-                   class="w-full h-48 object-cover rounded-lg mb-6"
+          <a href="membership.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
+            <article class="bg-white p-5 md:p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-0.5 flex gap-4 items-start md:block">
+              <img src="assets/images/home/card-people-showcase.jpg"
+                   alt="Network members talking over lunch at the HBN 2026 Showcase"
+                   class="w-24 h-24 sm:w-28 sm:h-28 md:w-full md:h-48 shrink-0 object-cover rounded-lg md:mb-6 group-hover:scale-[1.02] transition-transform duration-300"
                    loading="lazy"
-                   width="400"
-                   height="192">
-              <h3 class="text-xl font-semibold mb-4 group-hover:text-hbnGreen transition-colors">People</h3>
-              <p class="text-gray-600">Empowering people with knowledge and means to act around healthy buildings through education and communication.</p>
+                   width="800"
+                   height="533">
+              <div>
+                <h3 class="text-lg md:text-xl font-semibold mb-1 md:mb-4 group-hover:text-hbnGreen transition-colors">People</h3>
+                <p class="text-gray-700 text-sm md:text-base">Empowering people with knowledge and means to act around healthy buildings through education and communication.</p>
+              </div>
             </article>
           </a>
 
-          <a href="projects.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
-            <article class="bg-white p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
-              <img src="assets/images/news/funding.jpg"
-                   alt="Research team collaborating on healthy buildings project"
-                   class="w-full h-48 object-cover rounded-lg mb-6"
+          <a href="projects.html" class="block group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
+            <article class="bg-white p-5 md:p-8 rounded-xl shadow-lg group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-0.5 flex gap-4 items-start md:block">
+              <img src="assets/images/home/card-projects-showcase.jpg"
+                   alt="A full room listening to a talk at the HBN 2026 Showcase"
+                   class="w-24 h-24 sm:w-28 sm:h-28 md:w-full md:h-48 shrink-0 object-cover rounded-lg md:mb-6 group-hover:scale-[1.02] transition-transform duration-300"
                    loading="lazy"
-                   width="400"
-                   height="192">
-              <h3 class="text-xl font-semibold mb-4 group-hover:text-hbnGreen transition-colors">Our Projects</h3>
-              <p class="text-gray-600">Explore our funded research projects that are advancing knowledge in healthy and sustainable building environments.</p>
+                   width="800"
+                   height="533">
+              <div>
+                <h3 class="text-lg md:text-xl font-semibold mb-1 md:mb-4 group-hover:text-hbnGreen transition-colors">Our Projects</h3>
+                <p class="text-gray-700 text-sm md:text-base">Explore our funded research projects that are advancing knowledge in healthy and sustainable building environments.</p>
+              </div>
             </article>
           </a>
         </div>
@@ -580,7 +593,7 @@
         <a href="projects.html"
            class="inline-block px-8 py-4 text-lg font-semibold text-white bg-hbnGreenDark rounded-full
                   hover:bg-green-800 transition-all duration-300
-                  focus:outline-none focus:ring-4 focus:ring-hbnGreen/50
+                  focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2
                   shadow-lg hover:shadow-xl hover:scale-105 active:scale-95">
           Explore All Eight Projects
         </a>
@@ -620,11 +633,11 @@
               <p class="text-gray-600 text-sm leading-relaxed mb-5">Dr Gabriela Zapata-Lancaster and Dr Shuangyu Wei of Cardiff University on turning primary classrooms into living labs — combining indoor air quality, thermal comfort and energy efficiency research with child-led learning.</p>
               <div class="flex flex-wrap gap-3">
                 <a href="events/seminars/schools-as-living-labs/schools-as-living-labs.html"
-                   class="inline-block px-6 py-2.5 bg-hbnGreenDark text-white rounded-full font-semibold hover:bg-green-800 transition-colors shadow-md text-sm">
+                   class="inline-block px-6 py-3 bg-hbnGreenDark text-white rounded-full font-semibold hover:bg-green-800 transition-colors shadow-md text-sm">
                   Event details &rarr;
                 </a>
                 <a href="events.html"
-                   class="inline-block px-6 py-2.5 border border-gray-300 text-gray-600 rounded-full hover:bg-gray-50 transition-colors text-sm">
+                   class="inline-block px-6 py-2.5 border-2 border-hbnGreen text-hbnGreen font-semibold rounded-full hover:bg-hbnGreen hover:text-white transition-colors text-sm">
                   All events
                 </a>
               </div>
@@ -635,23 +648,23 @@
         <!-- Recent events -->
         <div>
           <div class="flex items-center gap-3 mb-5">
-            <span class="text-xs font-bold uppercase tracking-widest text-gray-500">Recent</span>
+            <span class="text-xs font-bold uppercase tracking-widest text-gray-600">Recent</span>
             <div class="flex-1 h-px bg-gray-200"></div>
           </div>
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             <article class="bg-white rounded-xl shadow-sm overflow-hidden flex flex-col border border-gray-100 hover:shadow-md transition-shadow duration-300">
               <div class="relative flex-shrink-0 h-48 bg-[#3b1206]">
-                <img loading="lazy" src="events/seminars/kathy/heating-britains-new-homes-1965.jpg"
+                <img loading="lazy" src="events/seminars/kathy/heating-britains-new-homes-1965-800.jpg"
                      alt="1965 National Coal Board brochure photograph from Heating Britain's New Homes"
                      class="w-full h-full object-cover opacity-75">
                 <div class="absolute top-3 left-3 bg-gray-700/80 text-white px-2.5 py-1 rounded-full text-xs font-medium">Concluded &middot; 19 Nov 2026</div>
               </div>
               <div class="p-6 flex flex-col flex-grow">
                 <h3 class="font-bold text-gray-800 mb-2">Burning for Warmth</h3>
-                <p class="text-gray-500 text-sm mb-4 flex-grow">Dr Kathy Davies and Dr Rebecca Wright of Northumbria University on how coal, gas and electricity all used health to argue for a share of Britain's living rooms.</p>
+                <p class="text-gray-600 text-sm mb-4 flex-grow">Dr Kathy Davies and Dr Rebecca Wright of Northumbria University on how coal, gas and electricity all used health to argue for a share of Britain's living rooms.</p>
                 <div class="flex items-center gap-4">
                   <span class="text-sm text-amber-800 font-semibold">Blog coming soon</span>
-                  <a href="events/seminars/kathy/kathy.html" class="text-sm text-gray-500 hover:text-gray-600">Event page</a>
+                  <a href="events/seminars/kathy/kathy.html" class="inline-flex items-center min-h-[44px] text-sm text-gray-600 hover:text-gray-900">Event page</a>
                 </div>
               </div>
             </article>
@@ -665,10 +678,10 @@
               </div>
               <div class="p-6 flex flex-col flex-grow">
                 <h3 class="font-bold text-gray-800 mb-2">World Ventilation Day Round Table 2026</h3>
-                <p class="text-gray-500 text-sm mb-4 flex-grow">Five networks, one motion on legally binding indoor air limits, and a vote before and after. Forty per cent of the room started undecided.</p>
+                <p class="text-gray-600 text-sm mb-4 flex-grow">Five networks, one motion on legally binding indoor air limits, and a vote before and after. Forty per cent of the room started undecided.</p>
                 <div class="flex items-center gap-4">
-                  <a href="blog/world-ventilation-day-2026.html" class="text-sm text-hbnGreen font-semibold hover:underline">Read write-up &rarr;</a>
-                  <a href="events/seminars/world_ventil8_day/world_ventil8_day.html" class="text-sm text-gray-500 hover:text-gray-600">Event page</a>
+                  <a href="blog/world-ventilation-day-2026.html" class="inline-flex items-center min-h-[44px] text-sm text-hbnGreen font-semibold hover:underline">Read write-up &rarr;</a>
+                  <a href="events/seminars/world_ventil8_day/world_ventil8_day.html" class="inline-flex items-center min-h-[44px] text-sm text-gray-600 hover:text-gray-900">Event page</a>
                 </div>
               </div>
             </article>
@@ -682,10 +695,10 @@
               </div>
               <div class="p-6 flex flex-col flex-grow">
                 <h3 class="font-bold text-gray-800 mb-2">Design for Safety: Jenny McLaughlin, Heathrow</h3>
-                <p class="text-gray-500 text-sm mb-4 flex-grow">Inclusive design, the agency pyramid, and what happens when you try to score something nobody can see.</p>
+                <p class="text-gray-600 text-sm mb-4 flex-grow">Inclusive design, the agency pyramid, and what happens when you try to score something nobody can see.</p>
                 <div class="flex gap-3">
-                  <a href="blog/agency-score-of-the-air.html" class="text-sm text-hbnGreen font-semibold hover:underline">Read write-up &rarr;</a>
-                  <a href="events/seminars/jenny/jenny.html" class="text-sm text-gray-500 hover:text-gray-600">Event page</a>
+                  <a href="blog/agency-score-of-the-air.html" class="inline-flex items-center min-h-[44px] text-sm text-hbnGreen font-semibold hover:underline">Read write-up &rarr;</a>
+                  <a href="events/seminars/jenny/jenny.html" class="inline-flex items-center min-h-[44px] text-sm text-gray-600 hover:text-gray-900">Event page</a>
                 </div>
               </div>
             </article>
@@ -810,8 +823,8 @@
     <!-- EPSRC Networks & Partner Hubs -->
     <section class="py-16 bg-gray-50">
       <div class="container mx-auto max-w-6xl px-6">
-        <h2 class="text-xl font-semibold text-gray-500 text-center mb-2 uppercase tracking-wider">EPSRC Networks &amp; Partner Hubs</h2>
-        <p class="text-center text-gray-500 text-sm mb-10">Research networks and EPSRC-funded hubs working in overlapping areas of built environment, indoor air quality, and healthy homes.</p>
+        <h2 class="text-2xl md:text-3xl font-bold text-gray-800 text-center mb-3">EPSRC Networks &amp; Partner Hubs</h2>
+        <p class="text-center text-gray-600 text-sm mb-10">Research networks and EPSRC-funded hubs working in overlapping areas of built environment, indoor air quality, and healthy homes.</p>
         <div class="flex flex-wrap justify-center gap-4 items-center">
 
           <!-- HESTIA -->
@@ -871,18 +884,18 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
           <!-- World Ventilation Day round table, 7 Nov 2026 -->
-          <a href="blog/world-ventilation-day-2026.html" class="group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
+          <a href="blog/world-ventilation-day-2026.html" class="group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
             <article class="bg-white rounded-xl shadow-lg overflow-hidden group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
               <div class="relative bg-[#0b2545]">
-                <img src="assets/images/events/seminars/world_ventil8_day/panel-card.jpg"
-                     alt="The five World Ventilation Day Round Table panellists"
-                     class="w-full h-48 object-cover opacity-75"
+                <img src="assets/images/events/seminars/world_ventil8_day/wvd-banner.png"
+                     alt="World Ventil8 Day banner: Collaborate to Ventilate"
+                     class="w-full h-48 object-cover object-left"
                      loading="lazy">
                 <div class="absolute top-3 left-3 bg-hbnBlue text-white text-xs font-semibold px-2.5 py-1 rounded-full">Events</div>
                 <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent h-20"></div>
               </div>
               <div class="p-6">
-                <time datetime="2026-11-07" class="text-sm text-gray-500 block mb-2">7 November 2026</time>
+                <time datetime="2026-11-07" class="text-sm text-gray-600 block mb-2">7 November 2026</time>
                 <h3 class="text-lg font-semibold mb-3 group-hover:text-hbnGreen transition-colors leading-snug">Act now, or count the cost first?</h3>
                 <p class="text-gray-600 text-sm mb-4">Five UK networks put one motion on legal limits for indoor air to the vote. Forty per cent of the room started undecided.</p>
                 <span class="text-hbnGreen font-medium group-hover:underline inline-flex items-center text-sm">
@@ -896,18 +909,18 @@
           </a>
 
           <!-- Agency score of the air, 23 Sept 2026 -->
-          <a href="blog/agency-score-of-the-air.html" class="group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
+          <a href="blog/agency-score-of-the-air.html" class="group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
             <article class="bg-white rounded-xl shadow-lg overflow-hidden group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
               <div class="relative bg-gray-900">
-                <img src="events/seminars/jenny/25260_EH_View17_AerialNight.jpg"
-                     alt="Heathrow Airport seen from the air at night"
-                     class="w-full h-48 object-cover opacity-75"
+                <img src="events/seminars/jenny/JennyMcL_headshot.jpg"
+                     alt="Jenny McLaughlin, Heathrow"
+                     class="w-full h-48 object-cover object-[50%_30%]"
                      loading="lazy">
                 <div class="absolute top-3 left-3 bg-hbnBlue text-white text-xs font-semibold px-2.5 py-1 rounded-full">Events</div>
                 <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent h-20"></div>
               </div>
               <div class="p-6">
-                <time datetime="2026-09-23" class="text-sm text-gray-500 block mb-2">23 September 2026</time>
+                <time datetime="2026-09-23" class="text-sm text-gray-600 block mb-2">23 September 2026</time>
                 <h3 class="text-lg font-semibold mb-3 group-hover:text-hbnGreen transition-colors leading-snug">What is the agency score of the air?</h3>
                 <p class="text-gray-600 text-sm mb-4">Jenny McLaughlin of Heathrow can score a building's inclusion in five photographs. We asked how the same scale copes with something nobody can see.</p>
                 <span class="text-hbnGreen font-medium group-hover:underline inline-flex items-center text-sm">
@@ -922,7 +935,7 @@
 
 
           <!-- Yuguo Li seminar recap — Jul 6 2026 -->
-          <a href="blog/yuguo-li-seminar-2026.html" class="group focus:outline-none focus:ring-4 focus:ring-hbnGreen/50 rounded-xl">
+          <a href="blog/yuguo-li-seminar-2026.html" class="group focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2 rounded-xl">
             <article class="bg-white rounded-xl shadow-lg overflow-hidden group-hover:shadow-xl transition-all duration-300 h-full group-hover:-translate-y-1">
               <div class="relative">
                 <img src="assets/images/blogs/yuguo-seminar-2026/yuguo_looking_at_camera.jpeg"
@@ -935,7 +948,7 @@
                 <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/50 to-transparent h-20"></div>
               </div>
               <div class="p-6">
-                <time datetime="2026-07-06" class="text-sm text-gray-500 block mb-2">6 July 2026</time>
+                <time datetime="2026-07-06" class="text-sm text-gray-600 block mb-2">6 July 2026</time>
                 <h3 class="text-lg font-semibold mb-3 group-hover:text-hbnGreen transition-colors leading-snug">Airborne Infection Risk: Prof. Yuguo Li on a New Way to Model Transmission</h3>
                 <p class="text-gray-600 text-sm mb-4">A write-up of Prof. Li's (University of Hong Kong) visit to Leeds, covering particle deposition, the branching-process model, and what it means for building ventilation.</p>
                 <span class="text-hbnGreen font-medium group-hover:underline inline-flex items-center text-sm">
@@ -954,7 +967,7 @@
           <a href="blog.html"
              class="inline-block px-8 py-4 text-lg font-semibold border-2 border-hbnGreen text-hbnGreen rounded-full
                     hover:bg-hbnGreen hover:text-white transition-all duration-300
-                    focus:outline-none focus:ring-4 focus:ring-hbnGreen/50">
+                    focus:outline-none focus:ring-4 focus:ring-hbnGreenDark focus:ring-offset-2">
             All posts on the blog →
           </a>
         </div>
@@ -985,14 +998,14 @@
           <a href="membership.html" 
              class="px-8 py-4 text-lg font-semibold bg-white text-hbnGreen rounded-full 
                     hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 active:scale-95
-                    focus:outline-none focus:ring-4 focus:ring-white/50
+                    focus:outline-none focus:ring-4 focus:ring-white
                     shadow-lg">
             Become a Member
           </a>
           <a href="contact.html" 
              class="px-8 py-4 text-lg font-semibold border-2 border-white text-white rounded-full 
                     hover:bg-white/10 transition-all duration-300 transform hover:scale-105 active:scale-95
-                    focus:outline-none focus:ring-4 focus:ring-white/50">
+                    focus:outline-none focus:ring-4 focus:ring-white">
             Contact Us
           </a>
         </div>
@@ -1014,7 +1027,7 @@
         <!-- Social Links -->
         <ul class="flex mt-4">
           <li class="mr-4 flex items-center">
-            <a href="https://www.linkedin.com/company/healthy-buildings-network/" target="_blank" class="text-gray-300 hover:text-hbnGreen transition-colors flex items-center">
+            <a href="https://www.linkedin.com/company/healthy-buildings-network/" target="_blank" class="text-gray-300 hover:text-hbnGreen transition-colors flex items-center min-h-[44px]">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
               </svg>
@@ -1022,7 +1035,7 @@
             </a>
           </li>
           <li class="mr-4 flex items-center">
-            <a href="mailto:healthy_buildings_network@leeds.ac.uk" class="text-gray-300 hover:text-hbnGreen transition-colors flex items-center">
+            <a href="mailto:healthy_buildings_network@leeds.ac.uk" class="text-gray-300 hover:text-hbnGreen transition-colors flex items-center min-h-[44px]">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
@@ -1035,27 +1048,27 @@
       <!-- Quick Links -->
       <div>
         <h4 class="text-xl font-bold mb-4">Quick Links</h4>
-        <ul class="space-y-2">
-          <li><a href="index.html" class="text-gray-300 hover:text-hbnGreen transition-colors">Home</a></li>
-          <li><a href="about.html" class="text-gray-300 hover:text-hbnGreen transition-colors">About</a></li>
-          <li><a href="blog.html" class="text-gray-300 hover:text-hbnGreen transition-colors">Blog</a></li>
-          <li><a href="events.html" class="text-gray-300 hover:text-hbnGreen transition-colors">Events</a></li>
-          <li><a href="projects.html" class="text-gray-300 hover:text-hbnGreen transition-colors">Projects</a></li>
-          <li><a href="membership.html" class="text-gray-300 hover:text-hbnGreen transition-colors">Membership</a></li>
-          <li><a href="contact.html" class="text-gray-300 hover:text-hbnGreen transition-colors">Contact</a></li>
+        <ul class="md:space-y-2">
+          <li><a href="index.html" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Home</a></li>
+          <li><a href="about.html" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">About</a></li>
+          <li><a href="blog.html" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Blog</a></li>
+          <li><a href="events.html" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Events</a></li>
+          <li><a href="projects.html" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Projects</a></li>
+          <li><a href="membership.html" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Membership</a></li>
+          <li><a href="contact.html" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Contact</a></li>
         </ul>
       </div>
   
       <!-- Affiliations -->
       <div>
         <h4 class="text-xl font-bold mb-4">Affiliations</h4>
-        <ul class="space-y-2">
-          <li><a href="https://fluids.leeds.ac.uk" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-hbnGreen transition-colors">Leeds Institute for Fluid Dynamics</a></li>
-          <li><a href="https://lssi.leeds.ac.uk" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-hbnGreen transition-colors">Leeds Social Sciences Institute</a></li>
-          <li><a href="https://lahri.leeds.ac.uk" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-hbnGreen transition-colors">Leeds Arts & Humanities Research Institute</a></li>
-          <li><a href="https://environment.leeds.ac.uk/institute-climate-atmospheric-science" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-hbnGreen transition-colors">ICAS</a></li>
-          <li><a href="https://sustainability.leeds.ac.uk/get-involved/leeds-living-lab/" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-hbnGreen transition-colors">Leeds Living Lab</a></li>
-          <li><a href="https://lida.leeds.ac.uk/" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-hbnGreen transition-colors">Leeds Institute for Data Analytics</a></li>
+        <ul class="md:space-y-2">
+          <li><a href="https://fluids.leeds.ac.uk" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Leeds Institute for Fluid Dynamics</a></li>
+          <li><a href="https://lssi.leeds.ac.uk" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Leeds Social Sciences Institute</a></li>
+          <li><a href="https://lahri.leeds.ac.uk" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Leeds Arts & Humanities Research Institute</a></li>
+          <li><a href="https://environment.leeds.ac.uk/institute-climate-atmospheric-science" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">ICAS</a></li>
+          <li><a href="https://sustainability.leeds.ac.uk/get-involved/leeds-living-lab/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Leeds Living Lab</a></li>
+          <li><a href="https://lida.leeds.ac.uk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[44px] md:min-h-0 text-gray-300 hover:text-hbnGreen transition-colors">Leeds Institute for Data Analytics</a></li>
          </ul>
       </div>
     </div>
@@ -1068,26 +1081,26 @@
 
   <!-- Cookie Consent Banner -->
   <div id="cookie-banner" 
-       class="fixed bottom-0 left-0 right-0 bg-gray-900 text-white p-4 z-50 hidden shadow-2xl"
+       class="fixed bottom-0 left-0 right-0 bg-gray-900 text-white px-4 py-3 md:p-4 z-50 hidden shadow-2xl"
        role="dialog"
        aria-labelledby="cookie-heading"
        aria-describedby="cookie-description">
-    <div class="container mx-auto max-w-6xl flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="container mx-auto max-w-6xl flex flex-col md:flex-row items-center justify-between gap-2 md:gap-4">
       <div>
-        <h2 id="cookie-heading" class="font-semibold mb-1">Cookie Notice</h2>
-        <p id="cookie-description" class="text-sm text-gray-300">
+        <h2 id="cookie-heading" class="font-semibold mb-1 hidden md:block">Cookie Notice</h2>
+        <p id="cookie-description" class="text-xs md:text-sm text-gray-300">
           We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.
           <a href="https://www.leeds.ac.uk/about/doc/privacy-policy" target="_blank" rel="noopener noreferrer" class="underline hover:text-hbnGreen focus:outline-none focus:text-hbnGreen">Learn more</a>
         </p>
       </div>
       <div class="flex gap-3 flex-shrink-0">
         <button id="accept-cookies" 
-                class="px-6 py-2 bg-hbnGreenDark rounded-full hover:bg-green-800 transition-colors text-sm font-medium
+                class="px-6 py-2 min-h-[44px] md:min-h-0 bg-hbnGreenDark rounded-full hover:bg-green-800 transition-colors text-sm font-medium
                        focus:outline-none focus:ring-2 focus:ring-hbnGreen focus:ring-offset-2 focus:ring-offset-gray-900">
           Accept All
         </button>
         <button id="reject-cookies" 
-                class="px-6 py-2 border border-white rounded-full hover:bg-gray-800 transition-colors text-sm font-medium
+                class="px-6 py-2 min-h-[44px] md:min-h-0 border border-white rounded-full hover:bg-gray-800 transition-colors text-sm font-medium
                        focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-900">
           Reject
         </button>
@@ -1173,6 +1186,9 @@
         // Show banner after a short delay
         setTimeout(function() {
           cookieBanner.classList.remove('hidden');
+          // keep keyboard focus from landing under the banner
+          document.documentElement.style.scrollPaddingBottom = cookieBanner.offsetHeight + 'px';
+          document.body.style.paddingBottom = cookieBanner.offsetHeight + 'px';
         }, 1000);
       }
 
@@ -1180,6 +1196,8 @@
         acceptCookies.addEventListener('click', function() {
           localStorage.setItem('cookieConsent', 'accepted');
           cookieBanner.classList.add('hidden');
+          document.documentElement.style.scrollPaddingBottom = '';
+          document.body.style.paddingBottom = '';
           // Initialize analytics or other cookie-dependent features here
         });
       }
@@ -1188,6 +1206,8 @@
         rejectCookies.addEventListener('click', function() {
           localStorage.setItem('cookieConsent', 'rejected');
           cookieBanner.classList.add('hidden');
+          document.documentElement.style.scrollPaddingBottom = '';
+          document.body.style.paddingBottom = '';
         });
       }
 
