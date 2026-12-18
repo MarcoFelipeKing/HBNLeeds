@@ -162,3 +162,16 @@ Filters `.event-card` by `data-category` (seminar/workshop/conference) and `data
 - Do not use `privacy.html` — it doesn't exist; the cookie banner links to the University of Leeds privacy policy URL.
 - `test.html` is a legacy file (duplicate of `project-map.html`) — do not link to it.
 - Funding section on `projects.html` is deliberately evergreen (no specific round dates) — do not add specific future dates.
+
+---
+
+## Editorial voice & anti-AI gate
+
+Benchmark pages for HBN house style: `blog/agency-score-of-the-air.html`, `people/*.html`, and `events/seminars/kathy/kathy.html`.
+
+Before publishing any new or edited copy:
+1. **No grant-brochure boilerplate:** Avoid `foster`, `empower`, `holistic`, `meaningful`, `transformative`, `pivotal`, `dynamic`, `cutting-edge`, `synergy`, `interplay`, `landscape`, `tapestry`, `delve`, `actionable`, `real-world impact`, `bridging the gap`, `at the intersection of`, `shaping the future`, and generic `stakeholders` (name the actual group).
+2. **No LLM syntactic crutches:** Avoid em-dash chains (aim for 0–1 em-dash per 500 words; use full stops, commas, colons, or parentheses instead). Do not use *"not just X, but Y"*, *"Rather than simply..."*, *"Whether you work in A, B, or C..."*, staccato trailer openings, or *"Absolutely!"*.
+3. **Quote integrity:** Never put AI-generated or AI-smoothed prose inside quotation marks attributed to a real person. Without verbatim notes, paraphrase in third person.
+4. **Specificity over abstraction:** Anchor prose in named people, real projects, concrete mechanisms, regulations, or honest trade-offs. Never invent placeholder authors or unnamed case studies.
+5. **UK English throughout:** Use UK spelling (`behaviour`, `organise`, `centre`, `mould`, `ageing`, `modelling`, `programme`) and UK dates (`25 February 2027`).

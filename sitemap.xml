@@ -101,11 +101,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.healthybuildingsnetwork.org/blog/biophilic.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://www.healthybuildingsnetwork.org/blog/blog_alexa.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -280,11 +275,6 @@
   </url>
   <url>
     <loc>https://www.healthybuildingsnetwork.org/events/seminars/louis/louis.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://www.healthybuildingsnetwork.org/events/conferences/UKIEG2025.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
